@@ -116,7 +116,6 @@ Reports per-flag agreement/disagreement with confidence levels.
 | Leet Speak / Typos | `N0.1`, `Clin1cally pr0ven` |
 | Letter Stretching | `BESTTTT EVERRR` |
 | Emoji Substitution | `🥇 #️⃣1️⃣ rated` |
-| Mixed Language | `全宇宙第一名` + English |
 | Fullwidth Unicode | `ＢＥＳＴ in the ｗｏｒｌｄ` |
 | Semantic Paraphrasing | "No other product comes close" |
 | Implied Claims | "9 out of 10 doctors choose..." |
